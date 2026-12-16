@@ -37,8 +37,7 @@ main {
 
 .qr-code-box {
   box-sizing: border-box;
-  width: 100%;
-  width: 320px;
+  max-inline-size: 20rem;
   background-color: var(--white);
   border-radius: 20px;
   display: flex;
