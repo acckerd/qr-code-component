@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Редактор
+.vscode/
+
+# Зависимости и сборки
+node_modules/
+.sass-cache/
+dist/
