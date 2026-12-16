@@ -4,8 +4,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ## Demo & Links
 
-- **Live Site URL:** https://github.io
-- **Repository URL:** https://github.com
+- **Live Site URL:** [https://github.io](https://acckerd.github.io/qr-code-component/)
+- **Repository URL:** [https://github.com](https://github.com/acckerd/qr-code-component)
 
 ## Screenshots
 
